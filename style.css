@@ -1,0 +1,164 @@
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    color:#333;
+    line-height:1.6;
+}
+
+/* Header */
+
+header{
+    background:#1f2937;
+    color:white;
+    text-align:center;
+    padding:30px 20px;
+}
+
+header h1{
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:18px;
+    margin-bottom:20px;
+}
+
+/* Navigation */
+
+nav{
+    margin-top:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 12px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+/* Sections */
+
+section{
+    width:80%;
+    margin:35px auto;
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+section h2{
+    color:#1f2937;
+    margin-bottom:15px;
+    border-bottom:2px solid #38bdf8;
+    padding-bottom:8px;
+}
+
+/* Paragraphs */
+
+section p{
+    margin-bottom:15px;
+    text-align:justify;
+}
+
+/* Lists */
+
+ul{
+    margin-left:25px;
+}
+
+li{
+    margin:10px 0;
+}
+
+/* Projects */
+
+article{
+    background:#f9f9f9;
+    border-left:5px solid #38bdf8;
+    padding:18px;
+    margin-top:20px;
+    border-radius:5px;
+}
+
+article h3{
+    color:#1f2937;
+    margin-bottom:8px;
+}
+
+/* Education */
+
+#education h3{
+    color:#0f766e;
+    margin-bottom:10px;
+}
+
+/* Contact */
+
+#contact p{
+    margin:10px 0;
+}
+
+/* Horizontal Line */
+
+hr{
+    border:none;
+    height:1px;
+    background:#ddd;
+    width:80%;
+    margin:25px auto;
+}
+
+/* Footer */
+
+footer{
+    background:#1f2937;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+
+/* Hover Effect */
+
+section:hover{
+    transform:translateY(-4px);
+    transition:0.3s;
+}
+
+/* Responsive Design */
+
+@media(max-width:768px){
+
+    section{
+        width:92%;
+    }
+
+    header h1{
+        font-size:30px;
+    }
+
+    nav{
+        display:flex;
+        flex-direction:column;
+        gap:10px;
+    }
+
+    nav a{
+        display:block;
+    }
+
+}
